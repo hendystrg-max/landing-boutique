@@ -1,0 +1,30 @@
+DESCRIPTION DES CHOIX DE CONCEPTION
+Projet : page d'atterrissage responsive pour une boutique en ligne
+
+1. Structure HTML
+J'ai utilisé des balises sémantiques (header, nav, main, section, article, footer)
+pour que la structure de la page soit claire et lisible. Le menu de navigation
+est placé dans l'en-tête et ses liens mènent aux différentes sections de la page
+grâce à des ancres (#accueil, #produits, #contact). La section produits contient
+4 fiches, chacune avec une image, un nom, une brève description et un bouton
+"Acheter maintenant".
+
+2. Couleurs et style
+J'ai choisi une palette simple et sobre : un bleu foncé (#2c3e50) pour l'en-tête
+et le pied de page, un fond gris clair (#f5f5f5) pour la page, des cartes
+blanches, et un orange (#f39c12) pour les boutons afin qu'ils attirent l'oeil.
+Les cartes ont des coins arrondis et une ombre légère pour donner un effet de
+relief. La police Arial est utilisée pour sa lisibilité.
+
+3. Mise en page responsive
+Les fiches produits sont placées dans une grille CSS (display: grid).
+- Sur ordinateur : 4 colonnes.
+- Sur tablette (écran de 900 px ou moins) : 2 colonnes.
+- Sur téléphone (écran de 600 px ou moins) : 1 colonne, et le menu s'empile
+  verticalement.
+Les images utilisent width: 100% pour s'adapter à la largeur de leur carte.
+La balise meta viewport permet un affichage correct sur mobile.
+
+4. Code propre
+Le code est commenté section par section et organisé dans le même ordre que
+la page (général, en-tête, menu, produits, pied de page, responsive).

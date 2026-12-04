@@ -1,0 +1,165 @@
+/* ==========================================
+   STYLE GÉNÉRAL
+   ========================================== */
+
+/* Le "*" cible tous les éléments : on enlève les marges par défaut */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Police et couleurs de toute la page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333333;
+  line-height: 1.6;
+}
+
+/* ==========================================
+   EN-TÊTE
+   ========================================== */
+
+header {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+header h1 {
+  margin-bottom: 15px;
+}
+
+/* ==========================================
+   MENU DE NAVIGATION
+   ========================================== */
+
+/* On enlève les puces de la liste */
+nav ul {
+  list-style: none;
+}
+
+/* On met les éléments du menu côte à côte */
+nav li {
+  display: inline-block;
+  margin: 0 15px;
+}
+
+/* Style des liens du menu */
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Effet quand la souris passe sur un lien */
+nav a:hover {
+  color: #f39c12;
+}
+
+/* ==========================================
+   SECTION PRODUITS
+   ========================================== */
+
+/* Espace autour de la section, et largeur maximale centrée */
+#produits {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Titre "Nos produits" */
+#produits h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* La boîte qui contient les 4 fiches : une grille de 4 colonnes */
+.liste-produits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* ==========================================
+   FICHE PRODUIT
+   ========================================== */
+
+.produit {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: center;
+}
+
+/* L'image prend toute la largeur de la fiche */
+.produit img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.produit h3 {
+  margin-bottom: 8px;
+}
+
+.produit p {
+  margin-bottom: 15px;
+}
+
+/* ==========================================
+   BOUTON ACHETER
+   ========================================== */
+
+.produit button {
+  background-color: #f39c12;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Effet quand la souris passe sur le bouton */
+.produit button:hover {
+  background-color: #d68910;
+}
+
+/* ==========================================
+   PIED DE PAGE
+   ========================================== */
+
+footer {
+  background-color: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 25px 20px;
+}
+
+/* ==========================================
+   RESPONSIVE (MEDIA QUERIES)
+   ========================================== */
+
+/* Tablettes et petits ordinateurs : écrans de 900px de large ou moins */
+@media (max-width: 900px) {
+  .liste-produits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Téléphones : écrans de 600px de large ou moins */
+@media (max-width: 600px) {
+  .liste-produits {
+    grid-template-columns: 1fr;
+  }
+
+  /* Le menu s'empile verticalement */
+  nav li {
+    display: block;
+    margin: 10px 0;
+  }
+}
